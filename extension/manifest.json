@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Sarvam Web Reader",
+  "version": "1.0",
+  "description": "Summarizes, translates to Hindi, and plays webpage text using Sarvam AI.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
